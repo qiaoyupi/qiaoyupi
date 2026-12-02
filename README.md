@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-orbit-code.jpg" width="800" alt="Joe (@qiaoyupi)" />
+  <img src="./assets/profile-orbit-banner.jpg" width="800" alt="Joe (@qiaoyupi)" />
 </p>
 
 <p align="center"><em>My dream is world peace.</em></p>
