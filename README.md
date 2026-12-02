@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/qiaoyupi/qiaoyupi.github.io">个人网站源码</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/qiaoyupi?tab=repositories">全部仓庫</a>
+  <a href="https://github.com/qiaoyupi?tab=repositories">全部仓库</a>
 </p>
 
 ## Hi there 👋
